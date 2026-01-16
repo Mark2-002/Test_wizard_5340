@@ -1,12 +1,21 @@
 sample:
-  name: Blinky Sample
+  description: Wi-Fi Fundamentals Course by Nordic Developer Academy (https://academy.nordicsemi.com/)
+  name: Wi-Fi Fundamentals Course - Lesson 2 Exercise 2 Solution
+  
+common: 
+    sysbuild: true
+    build_only: true
+    platform_exclude:
+      - native_sim
+    
 tests:
-  sample.basic.blinky:
-    tags:
-      - LED
-      - gpio
-    filter: dt_enabled_alias_with_parent_compat("led0", "gpio-leds")
-    depends_on: gpio
-    harness: led
-    integration_platforms:
-      - frdm_k64f
+  wifi_fund.l2.e2_sol.nrf5340dk: 
+    extra_args: SHIELD=nrf7002ek
+    integration_platforms: 
+    - nrf5340dk/nrf5340/cpuapp/ns
+    - nrf5340dk/nrf5340/cpuapp
+  
+  wifi_fund.l2.e2_sol.nrf7002dk:
+    integration_platforms: 
+    - nrf7002dk/nrf5340/cpuapp/ns
+    - nrf7002dk/nrf5340/cpuapp 
