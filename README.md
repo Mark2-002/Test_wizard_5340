@@ -20,7 +20,7 @@ At startup, the application runs these checks:
 3. **Bluetooth Low Energy:** starts connectable advertising with a custom GATT service. A connected central can read and write its characteristic and enable notifications; the test sends notification data and tracks connection/notification progress.
 4. **Wi-Fi:** requests a connection using the configured network credentials and waits for the network-connected event.
 5. **IP connectivity:** after the Wi-Fi check, runs `net ping 8.8.8.8` from the shell.
-6. **NFC Type 2 Tag:** a background thread emulates an NFC tag containing the URI `http://www.mlworkx.com` and logs NFC field events.
+6. **NFC Type 2 Tag:** a background thread emulates an NFC tag containing the URI `http://www.xyz.com` and logs NFC field events.
 
 LED patterns and UART log messages indicate progress and results. The I2C scan reports only the first responding address on each bus; it is a basic presence check, not a full device diagnostic.
 
