@@ -395,7 +395,7 @@ void nfc_write(void *p1, void *p2, void *p3)
 	ARG_UNUSED(p2);
 	ARG_UNUSED(p3);
 
-	static const uint8_t uri[] = "mlworkx.com";
+	static const uint8_t uri[] = "xyz.com";
 	uint8_t ndef_mdg_buf[128];
 	size_t len = sizeof(ndef_mdg_buf);
 
